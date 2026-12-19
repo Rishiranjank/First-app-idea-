@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Book Your Home Service</string>
+    <string name="app_tagline">Trusted Pros at Your Doorstep</string>
+    <string name="role_customer">Customer</string>
+    <string name="role_provider">Service Provider</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Enter your mobile number to receive a 4-digit OTP</string>
+    <string name="register_title">Create Your Account</string>
+    <string name="register_subtitle">Join India\'s trusted home service network</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify_otp">Verify &amp; Continue</string>
+    <string name="book_now">Book Now</string>
+    <string name="popular_services">Popular Services</string>
+    <string name="categories_title">Service Categories</string>
+    <string name="search_hint">Search AC repair, plumber, cleaning…</string>
+    <string name="select_profession">Select Your Profession</string>
+    <string name="error_invalid_phone">Please enter a valid 10-digit Indian mobile number.</string>
+    <string name="error_invalid_otp">Incorrect OTP. Please check the 4-digit code shown above.</string>
+    <string name="error_name_required">Please enter your full name.</string>
+    <string name="error_profession_required">Please select at least one profession.</string>
+    <string name="demo_otp_note">Demo Mode: Your OTP is</string>
+    <string name="use_current_location">Use My Current Location</string>
+    <string name="mode_gps">GPS</string>
+    <string name="mode_pincode">Pincode</string>
+    <string name="pincode_search_hint">Enter pincode or city (Doraha, Ludhiana, Delhi…)</string>
+    <string name="providers_within_10km">Providers Within 10 km</string>
+</resources>
